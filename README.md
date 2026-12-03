@@ -1,4 +1,4 @@
-  Personal Lifestyle Management System
+ToDoodle - A Personal Lifestyle Management System
 
 A simple To-Do List that helps homeowners organize their everyday responsibilities by priority and keep track of unfinished tasks.
 
