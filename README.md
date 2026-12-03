@@ -10,7 +10,7 @@ Managing everyday responsibilities can become overwhelming when there are severa
 
 You need nothing installed.
 
-1. Open the live page.
+1. Open the live page - https://github.com/noodlesandassociates-dive/ToDoodle
 2. Press F12 to open the browser's developer tools and select the Console tab to see the unfinished tasks organized by priority, followed by the total number of tasks remaining.
 
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser. Press F12 and select the Console tab to view the results.
